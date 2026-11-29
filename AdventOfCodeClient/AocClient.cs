@@ -17,7 +17,7 @@ public class AocClient {
     }
         
     public async Task<string[]> FetchInputAsync(int year, int day) {
-        if (year is < 2015 or > 2025)
+        if (year is < 2015 or > 2026)
             throw new ArgumentException($"Wrong year: {year}", nameof(year));
         if (day < 1 || year < 2025 && day > 25 || year >= 2025 && day > 12)
             throw new ArgumentException($"Wrong day: {day}", nameof(day));
